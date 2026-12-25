@@ -178,37 +178,6 @@ class SettingsActivity : ThemedActivity() {
         handler.postDelayed(recreateRunnable, 180L)
     }
 
-    // ---------- Appearance ----------
-
-    private fun setupAppearance() {
-        groups.addView(kit.header(getString(R.string.s_section_appearance)))
-        val card = kit.card()
-        val picker = ThemePickerView(this)
-        picker.setPadding(kit.px(12f), kit.px(16f), kit.px(12f), kit.px(14f))
-        picker.mode = ThemeManager.mode(this)
-        picker.accent = ThemeManager.accent(this)
-        picker.setOnModeSelectedListener { m ->
-            ThemeManager.setMode(this, m)
-            recreateSoon()
-        }
-        picker.setOnAccentSelectedListener { a ->
-            ThemeManager.setAccent(this, a)
-            recreateSoon()
-        }
-        card.addView(
-            picker,
-            LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT),
-        )
-        groups.addView(card)
-        groups.addView(kit.footnote(getString(R.string.s_theme_note)))
-    }
-
-    /** Lets the selection animation play, then rebuilds the screen with the new theme. */
-    private fun recreateSoon() {
-        handler.removeCallbacks(recreateRunnable)
-        handler.postDelayed(recreateRunnable, 180L)
-    }
-
     // ---------- Language ----------
 
     private fun setupGeneral() {
