@@ -144,6 +144,7 @@ tap "Çevir"; shot 15-tr-dark-convert
 check "turkce birim adi" "Gigabayt"
 tap "Döviz"; sleep 3; shot 16-tr-dark-currency
 tap "Hesap"; shot 17-tr-dark-calc
+adb shell am start -W -n $P/.ui.SettingsActivity >/dev/null 2>&1; sleep 4; up; shot 18-tr-dark-settings
 adb shell am force-stop $P
 
 adb logcat -d -b crash > $OUT/crash.txt

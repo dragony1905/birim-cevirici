@@ -111,10 +111,13 @@ class GlassSegmentedControl @JvmOverloads constructor(
         trackStrokePaint.color = stroke
         // Thumb: white on light themes, a lifted glass gray on dark ones.
         thumbPaint.color = if (night) {
-            ColorUtils.compositeColors(
-                ColorUtils.setAlphaComponent(onSurface, 0x2E),
-                ColorUtils.setAlphaComponent(fillStrong, 0xFF),
+            // Koyu zemin üstüne yarı saydam cam: beyaz yazı okunur kalsın
+            val surface = ColorUtils.setAlphaComponent(
+                GlassWidgetKit.color(context, com.google.android.material.R.attr.colorSurface, 0xFF1C1B24.toInt()),
+                0xFF,
             )
+            val base = ColorUtils.compositeColors(fillStrong, surface)
+            ColorUtils.compositeColors(ColorUtils.setAlphaComponent(onSurface, 0x1A), base)
         } else {
             Color.WHITE
         }
