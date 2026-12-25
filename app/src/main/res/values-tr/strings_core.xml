@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Birim Çevirici</string>
+    <string name="action_settings">Ayarlar</string>
+    <string name="action_add">Ekle</string>
+
+    <string name="tab_convert">Çevir</string>
+    <string name="tab_currency">Döviz</string>
+    <string name="tab_calc">Hesap</string>
+    <string name="tab_favorites">Kayıtlı</string>
+    <string name="tab_convert_title">Birim çevir</string>
+    <string name="tab_currency_title">Döviz</string>
+    <string name="tab_calc_title">Hesap makinesi</string>
+    <string name="tab_favorites_title">Kayıtlılar</string>
+</resources>

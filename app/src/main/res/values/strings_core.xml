@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_add">Add</string>
+
+    <string name="tab_convert">Convert</string>
+    <string name="tab_currency">Currency</string>
+    <string name="tab_calc">Calculator</string>
+    <string name="tab_favorites">Saved</string>
+    <string name="tab_convert_title">Convert</string>
+    <string name="tab_currency_title">Currency</string>
+    <string name="tab_calc_title">Calculator</string>
+    <string name="tab_favorites_title">Saved</string>
+</resources>

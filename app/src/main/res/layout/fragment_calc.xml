@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/calc_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/screen_padding"
+    android:paddingEnd="@dimen/screen_padding"
+    android:paddingBottom="@dimen/calc_bottom_clearance">
+
+    <com.google.android.material.card.MaterialCardView
+        style="@style/Birim.Card"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.85">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/glass_sheen"
+            android:gravity="bottom"
+            android:orientation="vertical"
+            android:paddingStart="18dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="18dp"
+            android:paddingBottom="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/calc_to_converter"
+                    style="@style/cv_SmallPill"
+                    android:layout_width="wrap_content"
+                    android:layout_height="34dp"
+                    android:text="@string/calc_send_converter"
+                    android:textColor="?attr/brandColor"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/calc_to_currency"
+                    style="@style/cv_SmallPill"
+                    android:layout_width="wrap_content"
+                    android:layout_height="34dp"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/calc_send_currency"
+                    android:textColor="?attr/brandColor"
+                    android:textSize="13sp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <ImageView
+                    android:id="@+id/calc_history"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    android:background="@drawable/bg_round_glass"
+                    android:contentDescription="@string/calc_history"
+                    android:padding="9dp"
+                    android:src="@drawable/ic_history" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <HorizontalScrollView
+                android:id="@+id/calc_expr_scroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <TextView
+                    android:id="@+id/calc_expr"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_medium"
+                    android:fontFeatureSettings="tnum"
+                    android:gravity="end"
+                    android:maxLines="1"
+                    android:minWidth="300dp"
+                    android:textColor="?attr/textMuted"
+                    android:textSize="22sp" />
+            </HorizontalScrollView>
+
+            <TextView
+                android:id="@+id/calc_result"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/inter_bold"
+                android:fontFeatureSettings="tnum"
+                android:gravity="end|center_vertical"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:text="0"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="52sp" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <LinearLayout
+        android:id="@+id/calc_keys"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="2"
+        android:orientation="vertical" />
+</LinearLayout>

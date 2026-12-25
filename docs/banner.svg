@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Birim Çevirici — birim, döviz ve hesap makinesi tek uygulamada" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Birim Çevirici</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050F2E"/>
+      <stop offset="0.55" stop-color="#0B2A6B"/>
+      <stop offset="1" stop-color="#04304A"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="16"/>
+      <feOffset dy="12"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.30"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+    <filter id="blurS" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="34"/></filter>
+    <filter id="phoneShadow" x="-40%" y="-20%" width="180%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="22"/>
+      <feOffset dx="-6" dy="18"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.45"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="phoneBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14306E" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#06162F" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="iconTile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#0891B2" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#A5F3FC"/>
+    </linearGradient>
+    <clipPath id="panelClip"><rect x="48" y="48" width="1184" height="544" rx="48"/></clipPath>
+    <clipPath id="screenClip"><rect x="862" y="40" width="292" height="560" rx="46"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="640" rx="40" fill="url(#bg)"/>
+  <g filter="url(#blur)">
+    <circle cx="180" cy="120" r="200" fill="#2563EB" opacity="0.85"/>
+    <circle cx="620" cy="620" r="200" fill="#06B6D4" opacity="0.65"/>
+    <circle cx="1060" cy="90" r="200" fill="#3B82F6" opacity="0.70"/>
+    <circle cx="1210" cy="560" r="170" fill="#22D3EE" opacity="0.55"/>
+    <circle cx="520" cy="150" r="110" fill="#6366F1" opacity="0.35"/>
+    <circle cx="800" cy="380" r="120" fill="#0EA5E9" opacity="0.30"/>
+  </g>
+
+  <!-- frosted glass panel -->
+  <g filter="url(#shadow)"><rect x="48" y="48" width="1184" height="544" rx="48" fill="url(#glass)"/></g>
+  <g clip-path="url(#panelClip)"><path d="M48 48 H1232 V190 C960 150 420 222 48 170 Z" fill="url(#sheen)" opacity="0.55"/></g>
+  <rect x="48.75" y="48.75" width="1182.5" height="542.5" rx="47.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <!-- app icon -->
+  <rect x="100" y="104" width="150" height="150" rx="40" fill="url(#iconTile)"/>
+  <path d="M140 105 H210 C232 105 249 122 249 144 V150 C210 136 150 142 101 162 V144 C101 122 118 105 140 105 Z" fill="#FFFFFF" opacity="0.20"/>
+  <rect x="100.75" y="104.75" width="148.5" height="148.5" rx="39.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <g filter="url(#shadow)"><g transform="translate(175 179) scale(1.0)" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M-32 -14 H30"/><path d="M17 -27 L30 -14 L17 -1"/><path d="M32 14 H-30"/><path d="M-17 1 L-30 14 L-17 27"/></g></g>
+  <path d="M262 92 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z" fill="#FFFFFF" opacity="0.9"/>
+
+  <text x="98" y="356" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="80" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1.5">Birim Çevirici</text>
+  <text x="102" y="408" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="27" font-weight="500" fill="#FFFFFF" fill-opacity="0.92">Birim, döviz ve hesap makinesi tek uygulamada.</text>
+  <text x="102" y="446" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="400" fill="#FFFFFF" fill-opacity="0.72">Unit &amp; Currency Converter for Android</text>
+  <rect x="102" y="480" width="164" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.13" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="126" cy="502" r="6" fill="#67E8F9"/>
+  <text x="142" y="509" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18.5" font-weight="600" fill="#FFFFFF" fill-opacity="0.95">13 kategori</text>
+  <rect x="278" y="480" width="195" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.13" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="302" cy="502" r="6" fill="#93C5FD"/>
+  <text x="318" y="509" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18.5" font-weight="600" fill="#FFFFFF" fill-opacity="0.95">47 para birimi</text>
+  <rect x="485" y="480" width="195" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.13" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="509" cy="502" r="6" fill="#A5B4FC"/>
+  <text x="525" y="509" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18.5" font-weight="600" fill="#FFFFFF" fill-opacity="0.95">Hesap makinesi</text>
+  <text x="102" y="562" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" font-weight="500" fill="#FFFFFF" fill-opacity="0.66">Android 8.0+ · Türkçe / English · reklamsız</text>
+
+  <!-- floating chips -->
+  <g filter="url(#shadow)"><rect x="598" y="108" width="240" height="60" rx="30" fill="url(#glass)"/></g>
+  <path d="M628 108 H808 A30 30 0 0 1 838 138 V132 C766 120 670 146 598 130 V138 A30 30 0 0 1 628 108 Z" fill="url(#sheen)"/>
+  <rect x="598.75" y="108.75" width="238.5" height="58.5" rx="29.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <g transform="translate(630 138)" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"><path d="M-4 6 V-12 A4 4 0 0 1 4 -12 V6"/><circle cx="0" cy="11" r="6.5" fill="#FB7185" stroke="#FFFFFF"/><path d="M0 9 V-4" stroke="#FB7185"/></g>
+  <text x="652" y="145" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">36,6 °C = 97,88 °F</text>
+  <g filter="url(#shadow)"><rect x="598" y="188" width="240" height="92" rx="28" fill="url(#glass)"/></g>
+  <path d="M626 188 H810 A28 28 0 0 1 838 216 V222 C766 210 670 236 598 220 V216 A28 28 0 0 1 626 188 Z" fill="url(#sheen)"/>
+  <rect x="598.75" y="188.75" width="238.5" height="90.5" rx="27.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <clipPath id="usClip"><circle cx="634" cy="220" r="17"/></clipPath>
+  <g clip-path="url(#usClip)"><rect x="617" y="203.00" width="34" height="5.16" fill="#DC2626"/><rect x="617" y="207.86" width="34" height="5.16" fill="#FFFFFF"/><rect x="617" y="212.71" width="34" height="5.16" fill="#DC2626"/><rect x="617" y="217.57" width="34" height="5.16" fill="#FFFFFF"/><rect x="617" y="222.43" width="34" height="5.16" fill="#DC2626"/><rect x="617" y="227.29" width="34" height="5.16" fill="#FFFFFF"/><rect x="617" y="232.14" width="34" height="5.16" fill="#DC2626"/><rect x="617" y="203" width="17.9" height="19.43" fill="#1E3A8A"/></g>
+  <circle cx="634" cy="220" r="16.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2"/>
+  <circle cx="676" cy="220" r="17" fill="#E30A17"/>
+  <circle cx="672.50" cy="220" r="8.00" fill="#FFFFFF"/>
+  <circle cx="674.60" cy="220" r="6.40" fill="#E30A17"/>
+  <path d="M678.00 220.00 L680.43 219.15 L680.49 216.58 L682.05 218.62 L684.51 217.88 L683.05 220.00 L684.51 222.12 L682.05 221.38 L680.49 223.42 L680.43 220.85 Z" fill="#FFFFFF"/>
+  <circle cx="676" cy="220" r="16.4" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2"/>
+  <text x="706" y="227" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">1 USD → TRY</text>
+  <text x="618" y="262" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500" fill="#FFFFFF" fill-opacity="0.75">Güncel kur · 47 para birimi</text>
+
+  <!-- phone mockup -->
+  <g filter="url(#phoneShadow)"><rect x="850" y="28" width="316" height="584" rx="56" fill="url(#phoneBody)"/></g>
+  <rect x="850.75" y="28.75" width="314.5" height="582.5" rx="55.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <g clip-path="url(#screenClip)">
+    <rect x="862" y="40" width="292" height="560" fill="#071A3D" fill-opacity="0.55"/>
+    <circle cx="900" cy="110" r="90" fill="#2563EB" opacity="0.65" filter="url(#blurS)"/>
+    <circle cx="1140" cy="540" r="90" fill="#06B6D4" opacity="0.55" filter="url(#blurS)"/>
+  </g>
+  <rect x="974" y="50" width="68" height="20" rx="10" fill="#020814" fill-opacity="0.9"/>
+  <text x="880" y="100" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#FFFFFF" fill-opacity="0.7">Birim Çevirici</text>
+  <text x="879" y="129" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF" letter-spacing="-0.4">Uzunluk</text>
+  <circle cx="1128" cy="118" r="17" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <path d="M1128.00 110.00 L1130.12 115.59 L1136.08 115.87 L1131.42 119.61 L1133.00 125.38 L1128.00 122.10 L1123.00 125.38 L1124.58 119.61 L1119.92 115.87 L1125.88 115.59 Z" fill="#FDE68A"/>
+  <g clip-path="url(#screenClip)">
+  <rect x="878" y="146" width="80" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="918.0" y="165" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">Uzunluk</text>
+  <rect x="966" y="146" width="72" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="1002.0" y="165" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF" fill-opacity="0.85" text-anchor="middle">Ağırlık</text>
+  <rect x="1046" y="146" width="80" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="1086.0" y="165" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF" fill-opacity="0.85" text-anchor="middle">Sıcaklık</text>
+  <rect x="1134" y="146" width="70" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="1169.0" y="165" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF" fill-opacity="0.85" text-anchor="middle">Hacim</text>
+  </g>
+  <rect x="876" y="188" width="264" height="96" rx="24" fill="url(#glass)"/>
+  <path d="M900 188 H1116 A24 24 0 0 1 1140 212 V222 C1061 210 955 236 876 220 V212 A24 24 0 0 1 900 188 Z" fill="url(#sheen)"/>
+  <rect x="876.75" y="188.75" width="262.5" height="94.5" rx="23.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <text x="894" y="214" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#FFFFFF" fill-opacity="0.75">santimetre (cm)</text>
+  <text x="893" y="262" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">100</text>
+  <rect x="970" y="232" width="2.5" height="34" rx="1.25" fill="#67E8F9"/>
+  <rect x="876" y="308" width="264" height="96" rx="24" fill="url(#brand)" fill-opacity="0.92"/>
+  <path d="M900 308 H1116 A24 24 0 0 1 1140 332 V340 C1060 330 960 346 876 338 V332 A24 24 0 0 1 900 308 Z" fill="#FFFFFF" opacity="0.18"/>
+  <rect x="876.5" y="308.5" width="263" height="95" rx="23.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="894" y="334" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF" fill-opacity="0.85">inç (in)</text>
+  <text x="893" y="382" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">39,37</text>
+  <g transform="translate(1112 368)" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"><rect x="-6" y="-10" width="14" height="16" rx="3.5"/><path d="M-10 -5 V8 A3 3 0 0 0 -7 11 H3"/></g>
+  <circle cx="1008" cy="296" r="23" fill="#0B1E46" fill-opacity="0.85"/>
+  <circle cx="1008" cy="296" r="21" fill="url(#brand)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.5"/>
+  <g transform="translate(1008 296)" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 9 V-9"/><path d="M-9.5 -4.5 L-5 -9 L-0.5 -4.5"/><path d="M5 -9 V9"/><path d="M0.5 4.5 L5 9 L9.5 4.5"/></g>
+  <text x="880" y="432" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" fill-opacity="0.8">Tüm birimler</text>
+  <rect x="876" y="442" width="264" height="128" rx="22" fill="url(#glass)"/>
+  <path d="M898 442 H1118 A22 22 0 0 1 1140 464 V472 C1061 460 955 486 876 470 V464 A22 22 0 0 1 898 442 Z" fill="url(#sheen)"/>
+  <rect x="876.75" y="442.75" width="262.5" height="126.5" rx="21.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <text x="894" y="470" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500" fill="#FFFFFF" fill-opacity="0.85">metre</text>
+  <text x="1122" y="470" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="end">1 m</text>
+  <path d="M894 481 H1122" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="894" y="500" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500" fill="#FFFFFF" fill-opacity="0.85">kilometre</text>
+  <text x="1122" y="500" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="end">0,001 km</text>
+  <path d="M894 511 H1122" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="894" y="530" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500" fill="#FFFFFF" fill-opacity="0.85">ayak</text>
+  <text x="1122" y="530" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="end">3,2808 ft</text>
+  <path d="M894 541 H1122" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="894" y="560" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500" fill="#FFFFFF" fill-opacity="0.85">milimetre</text>
+  <text x="1122" y="560" font-family="Inter, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="end">1.000 mm</text>
+  <rect x="968" y="586" width="80" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.55"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphYmE4Y2RkMy0xNjAzLTQzNjgtYjVlMy00ZTJiYmM1OGZkY2MAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaH4cQK7UNqP6nWnj8rh7d4sAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5NDhiZTU4Mi0xZTUxLTQ0MDYtYTllMC01MWZhYmEwY2EwYTlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo65SWmtymZuHRP9CoOi7eFgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggtNowA2Bi9SjZFP3Dzb5/vygEmAujnzinq5z5J6OVA0ykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaB359PPbvGiK3gwV7UTC/hQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILIYOE6SSzDU+CwrX2uanpxZrEK3q5HMXSuHnnZRpnyXZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUBvZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmFiYThjZGQzLTE2MDMtNDM2OC1iNWUzLTRlMmJiYzU4ZmRjYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhkNjU3NjdjLTUwYmYtNDM0YS04M2ZmLTM0N2UzZDI4NDlhNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC02jADYGL1KNkU/cPNvn+/KASYC6OfOKernPkno5UDTKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbErAKiBbX5u/wCmIh54rDmPdYAjGyrPchstBiH7kIEaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg5bJvp4bghbKysPVmDK/3NPvs/2D8oJhO67Rw0seccgl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLgYL+RZ4SxlCnieprPY7p1UVBvgvip9ZWHuBEOeLrwT5tDMgg4FzTOb3fRjEz89NxqZPCLnGELK7DmzNPRHiv4=</c2pa:manifest></metadata></svg>

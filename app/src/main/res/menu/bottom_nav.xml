@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_convert"
+        android:icon="@drawable/ic_nav_convert"
+        android:title="@string/tab_convert" />
+    <item
+        android:id="@+id/nav_currency"
+        android:icon="@drawable/ic_nav_currency"
+        android:title="@string/tab_currency" />
+    <item
+        android:id="@+id/nav_calc"
+        android:icon="@drawable/ic_nav_calc"
+        android:title="@string/tab_calc" />
+    <item
+        android:id="@+id/nav_favorites"
+        android:icon="@drawable/ic_nav_favorites"
+        android:title="@string/tab_favorites" />
+</menu>

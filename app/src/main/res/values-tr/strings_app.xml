@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_search">Ara</string>
+    <string name="app_clear">Temizle</string>
+    <string name="app_no_match">Aramana uyan bir şey yok</string>
+    <string name="app_favorite_add">Sık kullanılanlara ekle</string>
+    <string name="app_favorite_remove">Sık kullanılanlardan çıkar</string>
+    <string name="app_copy">Sonucu kopyala</string>
+    <string name="app_copied">Kopyalandı: %s</string>
+    <string name="app_swap">Yer değiştir</string>
+
+    <string name="cv_all_units">Tüm birimler</string>
+    <string name="cv_all_hint">Bir birime dokununca ona çevrilir. Basılı tutunca değeri kopyalanır.</string>
+    <string name="cv_pick_from">Şundan çevir</string>
+    <string name="cv_pick_to">Şuna çevir</string>
+    <string name="cv_formula">%1$s = %2$s</string>
+
+    <string name="cu_refresh">Yenile</string>
+    <string name="cu_others">Diğer para birimleri</string>
+    <string name="cu_disclaimer">Kurlar bilgi amaçlı ortalama piyasa kurlarıdır. Bankalar ve döviz büroları kendi alış ve satış kurlarını kullanır.</string>
+    <string name="cu_loading">Kurlar indiriliyor…</string>
+    <string name="cu_refresh_done">Kurlar güncellendi</string>
+    <string name="cu_refresh_failed">Kurlar indirilemedi. İnternet bağlantını kontrol et.</string>
+    <string name="cu_pick_from">Şundan çevir</string>
+    <string name="cu_pick_to">Şuna çevir</string>
+    <string name="cu_no_rates">Henüz kur yok. İndirmek için Yenile\'ye dokun.</string>
+    <string name="cu_no_rates_offline">İnternet yok. İnternete bağlanınca kurlar inecek.</string>
+    <string name="cu_offline_using">Çevrimdışı · %s kurları kullanılıyor</string>
+    <string name="cu_updated">%1$s kurları · %2$s indirildi · %3$s</string>
+    <string name="cu_need_rates">Döviz çevirmek için kurlar gerekli</string>
+    <string name="cu_no_rates_long">Kurları indirmek için bir kez internete bağlan. Sonra döviz çevirme son kurlarla internetsiz de çalışır.</string>
+
+    <string name="fv_favorites">Sık kullanılanlar</string>
+    <string name="fv_recent">Son çeviriler</string>
+    <string name="fv_clear_title">Son çeviriler silinsin mi?</string>
+    <string name="fv_clear_message">Çeviri ve hesap makinesi geçmişin silinir. Sık kullanılanlar kalır.</string>
+    <string name="fv_no_favorites">Çevir ya da Döviz ekranındaki yıldıza dokunarak bir çifti buraya ekleyebilirsin.</string>
+    <string name="fv_no_recent">Yaptığın çeviriler burada görünecek.</string>
+
+    <string name="calc_send_converter">Çeviriciye</string>
+    <string name="calc_send_currency">Dövize</string>
+    <string name="calc_history">Geçmiş</string>
+    <string name="calc_backspace">Sil</string>
+    <string name="calc_err_div0">Sıfıra bölünemez</string>
+    <string name="calc_err_math">Tanımsız</string>
+    <string name="calc_err_syntax">İşlemi kontrol et</string>
+    <string name="calc_history_empty">Yaptığın hesaplar burada görünecek.</string>
+    <string name="calc_history_clear">Geçmişi temizle</string>
+</resources>
