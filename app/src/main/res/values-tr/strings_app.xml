@@ -26,7 +26,7 @@
     <string name="cu_no_rates">Henüz kur yok. İndirmek için Yenile\'ye dokun.</string>
     <string name="cu_no_rates_offline">İnternet yok. İnternete bağlanınca kurlar inecek.</string>
     <string name="cu_offline_using">Çevrimdışı · %s kurları kullanılıyor</string>
-    <string name="cu_updated">%1$s kurları · %2$s indirildi · %3$s</string>
+    <string name="cu_updated">%1$s kurları · %2$s</string>
     <string name="cu_need_rates">Döviz çevirmek için kurlar gerekli</string>
     <string name="cu_no_rates_long">Kurları indirmek için bir kez internete bağlan. Sonra döviz çevirme son kurlarla internetsiz de çalışır.</string>
 

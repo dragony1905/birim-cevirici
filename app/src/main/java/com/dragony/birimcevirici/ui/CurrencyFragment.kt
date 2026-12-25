@@ -58,6 +58,9 @@ class CurrencyFragment : Fragment(R.layout.fragment_currency), Refreshable {
         val ctx = requireContext()
         input = view.findViewById(R.id.cu_input)
         result = view.findViewById(R.id.cu_result)
+        androidx.core.widget.TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(
+            result, 18, 38, 1, android.util.TypedValue.COMPLEX_UNIT_SP,
+        )
         fromUnit = view.findViewById(R.id.cu_from_unit)
         toUnit = view.findViewById(R.id.cu_to_unit)
         fromName = view.findViewById(R.id.cu_from_name)
@@ -261,12 +264,12 @@ class CurrencyFragment : Fragment(R.layout.fragment_currency), Refreshable {
             }
             else -> {
                 val time = if (snap.sourceTime > 0) snap.sourceTime else snap.fetchedAt
-                val whenText = DateUtils.getRelativeTimeSpanString(
-                    snap.fetchedAt, System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS,
-                ).toString()
-                val date = DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT, Num.locale(ctx)).format(Date(time))
+                val date = DateUtils.formatDateTime(
+                    ctx, time,
+                    DateUtils.FORMAT_SHOW_DATE or DateUtils.FORMAT_SHOW_TIME or DateUtils.FORMAT_ABBREV_MONTH or DateUtils.FORMAT_NO_YEAR,
+                )
                 statusText.text = if (lastFailed) getString(R.string.cu_offline_using, date)
-                else getString(R.string.cu_updated, date, whenText, snap.source)
+                else getString(R.string.cu_updated, date, snap.source)
                 statusIcon.setImageResource(if (lastFailed) R.drawable.ic_wifi_off else R.drawable.ic_globe)
                 statusIcon.imageTintList = ColorStateList.valueOf(if (lastFailed) warn else muted)
             }

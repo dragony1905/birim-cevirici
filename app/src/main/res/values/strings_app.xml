@@ -26,7 +26,7 @@
     <string name="cu_no_rates">No rates yet. Tap Refresh to download them.</string>
     <string name="cu_no_rates_offline">No internet. Rates will download once you\'re online.</string>
     <string name="cu_offline_using">Offline · using rates from %s</string>
-    <string name="cu_updated">Rates of %1$s · downloaded %2$s · %3$s</string>
+    <string name="cu_updated">Rates of %1$s · %2$s</string>
     <string name="cu_need_rates">Rates are needed to convert currencies</string>
     <string name="cu_no_rates_long">Connect to the internet once to download exchange rates. After that, currency conversion also works offline with the last rates.</string>
 

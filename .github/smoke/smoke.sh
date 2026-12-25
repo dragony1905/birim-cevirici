@@ -53,6 +53,30 @@ PY
 
 shot() { sleep 1; adb exec-out screencap -p > $OUT/$1.png; }
 clear_field() { adb shell input keyevent KEYCODE_MOVE_END; for i in $(seq 1 26); do adb shell input keyevent 67; done; }
+# Klavye açıksa kapat (Geri tuşu yalnızca klavye görünürken)
+hidekb() { if adb shell dumpsys input_method | grep -q "mInputShown=true"; then adb shell input keyevent 4; sleep 1; fi; }
+SIZE=$(adb shell wm size | grep -o '[0-9]*x[0-9]*' | tail -1); W=${SIZE%x*}; H=${SIZE#*x}
+up() { adb shell input swipe $((W/2)) $((H*3/4)) $((W/2)) $((H/4)) 300; sleep 1; }
+# Kategori çubuğunu başa sar (parmak sağa)
+cats_start() { local y=$(python3 - <<'PY'
+import re
+t=open('smoke-out/ui.xml',encoding='utf-8').read()
+m=re.search(r'resource-id="com.dragony.birimcevirici:id/cv_cat_scroll"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
+print((int(m.group(2))+int(m.group(4)))//2 if m else 0)
+PY
+); [ "$y" != "0" ] && for i in 1 2 3; do adb shell input swipe $((W/6)) $y $((W*5/6)) $y 200; done; sleep 1; }
+
+# Kategoriyi bulana kadar çubuğu sola kaydırıp dokunur
+tap_cat() { dump; cats_start; for i in 1 2 3 4 5 6 7; do
+  dump; if grep -q "text=\"$1\"" $OUT/ui.xml; then tap "$1"; return; fi
+  local y=$(python3 - <<'PY'
+import re
+t=open('smoke-out/ui.xml',encoding='utf-8').read()
+m=re.search(r'resource-id="com.dragony.birimcevirici:id/cv_cat_scroll"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',t)
+print((int(m.group(2))+int(m.group(4)))//2 if m else 0)
+PY
+); [ "$y" = "0" ] && break; adb shell input swipe $((W*4/5)) $y $((W/3)) $y 300; sleep 1; done
+  echo "tap_cat '$1' -> YOK" | tee -a $OUT/steps.txt; }
 
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 8
 shot 01-convert
@@ -61,39 +85,39 @@ shot 01-convert
 tap "id:cv_input"; clear_field; adb shell input text "250"; sleep 1
 check "uzunluk alanina yazma" "250"
 check "250 cm = 98,425 in" "98.425"
-adb shell input keyevent 111; shot 02-convert-250
+hidekb; shot 02-convert-250
 
 # Virgüllü giriş
 tap "id:cv_input"; clear_field; adb shell input text "12,5"; sleep 1
 check "virgullu giris 12,5 cm" "4.9212"
-adb shell input keyevent 111
+hidekb
 
 # 2) Sıcaklık
-tap "Temperature"; tap "id:cv_input"; clear_field; adb shell input text "100"; sleep 1
+tap_cat "Temperature"; tap "id:cv_input"; clear_field; adb shell input text "100"; sleep 1
 check "100 C = 212 F" "212"
-adb shell input keyevent 111; shot 03-temperature
+hidekb; shot 03-temperature
 
 # 3) Birim seçici + arama
-tap "Length"; tap "id:cv_to_unit"; sleep 2; shot 04-picker
+tap_cat "Length"; tap "id:cv_to_unit"; sleep 2; shot 04-picker
 tap "id:pk_search"; adb shell input text "mile"; sleep 2
 check "seciciye arama yazma" "Mile"
 shot 04b-picker-search
-tap "Mile"; sleep 1; shot 05-mile
+tap "Mile"; sleep 1; check "inc-mil secildi" "Mile"; shot 05-mile
 tap "Swap"; shot 06-swapped
 tap "Add to favorites"
 
 # 4) Veri boyutu, aşağı kaydır
-tap "Data size"; shot 07-data
-adb shell input swipe 540 1700 540 600 300; shot 07b-data-scrolled
+tap_cat "Data size"; shot 07-data
+up; shot 07b-data-scrolled
 
 # 5) Döviz (kurlar internetten iner)
 tap "Currency"; sleep 10; shot 08-currency
 tap "id:cu_input"; clear_field; adb shell input text "50"; sleep 1
 check "doviz alanina yazma" "50"
-adb shell input keyevent 111; shot 09-currency-50
-adb shell input swipe 540 1700 540 600 300; shot 09b-currency-scrolled
+hidekb; shot 09-currency-50
+up; shot 09b-currency-scrolled
 tap "id:cu_to_unit"; sleep 2; shot 10-currency-picker
-adb shell input keyevent 4; sleep 1
+tap "Euro"; sleep 1; check "euro secildi" "EUR"
 
 # 6) Hesap makinesi: 12+3×4 = 24
 tap "Calculator"; tap "AC"; tap "C"
@@ -106,8 +130,8 @@ tap "Saved"; shot 13-saved
 
 # 8) Ayarlar
 adb shell am start -W -n $P/.ui.SettingsActivity >/dev/null 2>&1; sleep 4; shot 14-settings
-adb shell input swipe 540 1700 540 500 300; shot 14b-settings
-adb shell input swipe 540 1700 540 500 300; shot 14c-settings
+up; shot 14b-settings
+up; shot 14c-settings
 adb shell input keyevent 4; sleep 2
 
 # 9) Türkçe ve koyu görünüm

@@ -51,6 +51,9 @@ class ConvertFragment : Fragment(R.layout.fragment_convert), Refreshable {
         val ctx = requireContext()
         input = view.findViewById(R.id.cv_input)
         result = view.findViewById(R.id.cv_result)
+        androidx.core.widget.TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(
+            result, 18, 38, 1, android.util.TypedValue.COMPLEX_UNIT_SP,
+        )
         fromUnit = view.findViewById(R.id.cv_from_unit)
         toUnit = view.findViewById(R.id.cv_to_unit)
         fromName = view.findViewById(R.id.cv_from_name)
