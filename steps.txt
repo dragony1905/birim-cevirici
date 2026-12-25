@@ -1,0 +1,30 @@
+tap 'id:cv_input' -> 160 245
+tap 'id:cv_input' -> 160 245
+tap 'Temperature' -> 281 111
+tap 'id:cv_input' -> 160 245
+tap 'Length' -> 71 111
+tap 'id:cv_to_unit' -> 98 361
+tap 'id:pk_search' -> 160 179
+tap 'Mile' -> 189 170
+tap 'Swap' -> 254 318
+tap 'Add to favorites' -> 262 185
+tap 'Data size' -> 316 111
+tap 'Currency' -> 124 588
+tap 'id:cu_input' -> 160 252
+tap 'id:cu_to_unit' -> 94 368
+tap 'Euro' -> 189 350
+tap 'Calculator' -> 196 588
+tap 'AC' -> 51 306
+tap 'C' -> YOK
+tap '1' -> 51 462
+tap '2' -> 123 462
+tap '+' -> 268 462
+tap '3' -> 195 462
+tap '×' -> 268 358
+tap '4' -> 51 410
+tap '=' -> 267 514
+tap 'To converter' -> 88 217
+tap 'Saved' -> 268 588
+tap 'Çevir' -> 52 588
+tap 'Döviz' -> 124 588
+tap 'Hesap' -> 196 588
