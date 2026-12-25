@@ -349,6 +349,10 @@ class CurrencyFragment : Fragment(R.layout.fragment_currency), Refreshable {
         listOf(1.0, 10.0, 100.0, 500.0, 1000.0).forEachIndexed { i, q ->
             val t = TextView(ctx, null, 0, R.style.cv_SmallPill).apply {
                 text = Num.format(q, Num.locale(ctx), -1, true)
+                setPadding(ctx.dp(4), 0, ctx.dp(4), 0)
+                androidx.core.widget.TextViewCompat.setAutoSizeTextTypeUniformWithConfiguration(
+                    this, 10, 14, 1, android.util.TypedValue.COMPLEX_UNIT_SP,
+                )
                 setOnClickListener {
                     ViewKit.tick(it)
                     setInput(Num.plain(ctx, q))

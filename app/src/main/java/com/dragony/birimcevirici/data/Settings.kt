@@ -34,6 +34,6 @@ object Settings {
     fun lastTab(ctx: Context): Int = p(ctx).getInt("last_tab", 0)
     fun setLastTab(ctx: Context, v: Int) = p(ctx).edit().putInt("last_tab", v).apply()
 
-    /** Seçenekler: otomatik, 0, 2, 4, 6, 8 */
-    val DECIMAL_STEPS = listOf(-1, 0, 2, 4, 6, 8)
+    /** Seçenekler: otomatik, 0, 2, 4, 6 */
+    val DECIMAL_STEPS = listOf(-1, 0, 2, 4, 6)
 }

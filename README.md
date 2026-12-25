@@ -55,7 +55,7 @@ Sayıyı yaz, sonucu kategorideki bütün birimlerde aynı anda gör. Kurlar int
 | 🧮 **Hesap makinesi** | iOS tarzı; **%**, parantez, **√**, üs ve **geçmiş**. Sonucu çeviriciye ya da döviz ekranına gönder. |
 | ⭐ **Favoriler ve son çevirmeler** | Sık kullandığın çiftleri yıldızla, son çevirmelere tek dokunuşla dön. |
 | 🎨 **Tema** | Sistem, açık, koyu, **düz siyah**, **düz beyaz** + 6 vurgu rengi (Mor, Okyanus, Nane, Gün batımı, Gül, Grafit). Liquid Glass arayüz, Inter yazı tipi. |
-| ⚙️ **Ayarlar** | Türkçe / English, ondalık basamak (otomatik, 0, 2, 4, 6, 8), binlik ayırıcı, titreşim, ana para birimi. |
+| ⚙️ **Ayarlar** | Türkçe / English, ondalık basamak (otomatik, 0, 2, 4, 6), binlik ayırıcı, titreşim, ana para birimi. |
 
 ### 💱 Kurlar nereden geliyor?
 
@@ -120,7 +120,7 @@ Arayüzde kullanılan [Inter](https://rsms.me/inter/) yazı tipi SIL Open Font L
   currency screen.
 - **Favorites** (star a pair) and **recent conversions**.
 - **Settings:** System / Light / Dark / Pure black / Pure white themes + 6 accent colors (Violet, Ocean, Mint, Sunset,
-  Rose, Graphite), Turkish / English, decimal places (auto, 0, 2, 4, 6, 8), thousands separator, haptics, home currency.
+  Rose, Graphite), Turkish / English, decimal places (auto, 0, 2, 4, 6), thousands separator, haptics, home currency.
 
 **Privacy:** the only permission is INTERNET, used only to download exchange rates. No account, no ads, no tracking;
 all data stays on your phone.

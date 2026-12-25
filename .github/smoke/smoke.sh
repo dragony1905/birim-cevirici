@@ -116,6 +116,7 @@ tap "id:cu_input"; clear_field; adb shell input text "50"; sleep 1
 check "doviz alanina yazma" "50"
 hidekb; shot 09-currency-50
 up; shot 09b-currency-scrolled
+adb shell input swipe $((W/2)) $((H/3)) $((W/2)) $((H*5/6)) 300; adb shell input swipe $((W/2)) $((H/3)) $((W/2)) $((H*5/6)) 300; sleep 1
 tap "id:cu_to_unit"; sleep 2; shot 10-currency-picker
 tap "Euro"; sleep 1; check "euro secildi" "EUR"
 
@@ -140,7 +141,7 @@ adb shell cmd uimode night yes >/dev/null 2>&1 || true
 adb shell am force-stop $P; sleep 1
 adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 7
 tap "Çevir"; shot 15-tr-dark-convert
-check "turkce ondalik virgul" ","
+check "turkce birim adi" "Gigabayt"
 tap "Döviz"; sleep 3; shot 16-tr-dark-currency
 tap "Hesap"; shot 17-tr-dark-calc
 adb shell am force-stop $P
